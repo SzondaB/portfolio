@@ -295,10 +295,10 @@ export const translations = {
     home: {
       about: {
         eyebrow: 'About me',
-        profession: 'Computer Engineer',
+        profession: 'Computer Science Engineer',
 
         description: [
-          'I completed my studies in Computer Engineering at the University of Debrecen, where I developed a strong interest in artificial intelligence and automation.',
+          'I completed my studies in Computer Science Engineering at the University of Debrecen, where I developed a strong interest in artificial intelligence and automation.',
           'I believe that good software development is not only about writing working code, but also about designing well-thought-out systems.',
           'In my projects, I always aim to understand the root cause of a problem and build sustainable, long-term solutions around it.',
           'I am currently working on projects that combine artificial intelligence and automation. I am particularly interested in intelligent systems, pattern recognition, and AI solutions designed for real-world problems.'
